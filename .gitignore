@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Keys
+keys/
+*.pem
+*.p8
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# IDE
+.vscode/
+.idea/
+
+# Generated docs
+generate_docs.py
